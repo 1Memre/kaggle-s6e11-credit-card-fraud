@@ -1168,3 +1168,8 @@ GPT-2 modeli: Masaya Kawamata (CC BY 4.0) · 17 model: MathsOnChain (CC BY 4.0) 
 - 1 Aralık: Kaggle defteri 'S6E11 | 81 submissions: public vs private' GİZLİ yüklendi (kaggle CLI 2.2.5 .venv'e kuruldu, kernels push): https://www.kaggle.com/code/emreobanmm/s6e11-81-submissions-public-vs-private — Kaggle'da hatasız çalıştı (28 sn). Kaynak: kaggle_notebook/writeup/build_notebook.py. Kullanıcı onayıyla herkese açılacak.
 - 1 Aralık: defter kontrol edildi (filigran/AI ibaresi YOK), metin düzeltmeleri (abartılı iddialar yumuşatıldı, teşekkür listesi kullanılanlarla sınırlandı) + 2 yeni grafik (adım farkları çubuk grafiği, 'public'e göre seçseydim' çizgisi). Sürüm 3 Kaggle'da hatasız, hâlâ GİZLİ.
 - 1 Aralık: Kaggle defteri HERKESE AÇILDI (sürüm 4, kullanıcı onayıyla): https://www.kaggle.com/code/emreobanmm/s6e11-81-submissions-public-vs-private . Sıradaki: GitHub yüklemesi (src/, RESUME.md, kaggle_notebook/, README; data/ext/oof/subs/cache/.venv hariç).
+
+## GitHub yüklemesi (2026-12-01)
+- Depo açıldı (herkese açık): https://github.com/1Memre/kaggle-s6e11-credit-card-fraud
+- İçerik: src/, kaggle_notebook/, RESUME.md, README.md (242 dosya). data/ext/oof/subs/cache/.venv yok.
+- Commit e-postası GitHub noreply adresi (gmail paylaşılmadı).
