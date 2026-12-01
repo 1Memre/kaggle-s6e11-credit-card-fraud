@@ -1,0 +1,13 @@
+# Only code, notebooks, the log and the README are published.
+/*
+!/src/
+!/kaggle_notebook/
+!/RESUME.md
+!/README.md
+!/.gitignore
+__pycache__/
+*.pyc
+.DS_Store
+kaggle_notebook/writeup/_check.py
+kaggle_notebook/writeup/_fig*.png
+kaggle_notebook/writeup/kernel-metadata.json
